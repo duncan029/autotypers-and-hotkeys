@@ -1,0 +1,18 @@
+{
+    "Fast Coder": {
+        "wpm": 80,
+        "correction_chance": 0.02,
+        "pause_duration": [
+            0.1,
+            0.5
+        ]
+    },
+    "Relaxed Writer": {
+        "wpm": 60,
+        "correction_chance": 0.05,
+        "pause_duration": [
+            0.5,
+            2.0
+        ]
+    }
+}
