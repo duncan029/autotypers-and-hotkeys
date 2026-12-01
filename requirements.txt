@@ -1,0 +1,4 @@
+keyboard>=0.13.5
+PyQt6>=6.0.0
+pywin32>=306
+tkinterdnd2>=0.3.0

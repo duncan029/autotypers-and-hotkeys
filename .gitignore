@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Packaging outputs
+build/
+dist/
+
+# Runtime state, configs, and logs
+*.log
+autotyper_state.json
+autotyper_state.txt
+autoscroller_config.json
